@@ -1,4 +1,4 @@
-## SESIÓN 14
+## LECCIÓN 14
 
 En la sesión 14 Hemos hecho nuestro primer diseño de una PCB muy sencilla en este caso una placa simple para el uso de dos leds. con esta sesión hemos aprendido el funcionamiento básico del software de kicad sobre el cual seguiremos investigando sus opciones estos días.  
 Durante el proceso hemos tenido que arreglar errores como el que nos muestra la segunda foto, que nos indicaba que no habíamos indicado una fuente de potencia.  Para arreglarlo hemos añadido la power flag indicando que la potencia vendría de un sitio externo en nuestro caso pudiendo ser una placa arduino.  
